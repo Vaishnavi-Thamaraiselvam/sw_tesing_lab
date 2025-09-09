@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Mangola Suite">
+    <test name="Mangola Tests">
+        <classes>
+            <class name="testing.RegisterTest"/>
+            <class name="testing.LoginTest"/>
+            <class name="testing.CartTest"/>
+            <class name="testing.OrderTest"/>
+            <class name="testing.LogoutTest"/>
+        </classes>
+    </test>
+</suite>
